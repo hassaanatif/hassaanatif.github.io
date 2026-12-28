@@ -15,7 +15,7 @@ hassaanatif.github.io/portfolio -->
     </td>
     <td style="border: none; vertical-align: top; width: 70%;">
       <h1>Hey, I'm Hassaan Atif! 👋</h1>
-      <p>A professional Software Engineer who has worked with several high-profile entities within the healthcare and public guidance sectors. I'm especially skilled in working with correctness-critical systems. I'm also an aspiring AI researcher interested in the architectural considerations of Large Language Models.</p>
+      <p>A professional Software Engineer who has worked with several high-profile entities within the healthcare and public guidance sectors. I'm especially skilled in working with correctness-critical systems. I'm also an aspiring Neuroscience researcher interested in studying the dynamical behavior of neural populations to understand perception, action, learning, and adaptive behavior. </p>
       
       <ul>
         <li>🚀 5+ years of Professional Software Engineering experience.</li>
